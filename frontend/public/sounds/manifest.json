@@ -1,0 +1,34 @@
+{
+  "source": "https://typersguild.com/mechanical-key-sounds",
+  "cdn": "https://public.typersguild.com/sound",
+  "license": "Sons récupérés depuis typersguild.com — usage à vérifier auprès de la source avant distribution.",
+  "format": "MP3 (128 kbps, 44.1 kHz, mono)",
+  "structure": {
+    "press": {
+      "generic": ["press/GENERIC_R0.mp3", "press/GENERIC_R1.mp3", "press/GENERIC_R2.mp3", "press/GENERIC_R3.mp3", "press/GENERIC_R4.mp3"],
+      "space": "press/SPACE.mp3",
+      "enter": "press/ENTER.mp3",
+      "backspace": "press/BACKSPACE.mp3"
+    },
+    "release": {
+      "generic": "release/GENERIC.mp3",
+      "space": "release/SPACE.mp3",
+      "enter": "release/ENTER.mp3",
+      "backspace": "release/BACKSPACE.mp3"
+    }
+  },
+  "switches": [
+    { "id": "alpaca", "name": "Alpaca", "type": "Smooth Linear" },
+    { "id": "blackink", "name": "Gateron Black Ink", "type": "Linear" },
+    { "id": "bluealps", "name": "Blue Alps", "type": "Clicky" },
+    { "id": "boxnavy", "name": "Box Navy", "type": "Clicky" },
+    { "id": "cream", "name": "NK Cream", "type": "Linear" },
+    { "id": "holypanda", "name": "Holy Panda", "type": "Tactile" },
+    { "id": "mxblack", "name": "Cherry MX Black", "type": "Linear" },
+    { "id": "mxblue", "name": "Cherry MX Blue", "type": "Clicky", "note": "Touches spéciales (SPACE/ENTER/BACKSPACE) absentes du CDN — utiliser les sons generic en repli." },
+    { "id": "mxbrown", "name": "Cherry MX Brown", "type": "Tactile" },
+    { "id": "redink", "name": "Gateron Red Ink", "type": "Linear" },
+    { "id": "topre", "name": "Topre", "type": "Electro-Capacitive" },
+    { "id": "turquoise", "name": "Turquoise Tealios", "type": "Tactile" }
+  ]
+}

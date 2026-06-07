@@ -1,0 +1,18 @@
+# Dépendances
+node_modules/
+
+# Build
+dist/
+
+# Base de données locale
+backend/data/
+*.db
+*.db-shm
+*.db-wal
+
+# Divers
+.DS_Store
+*.log
+.vscode/
+.env
+.env.local

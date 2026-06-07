@@ -1,0 +1,22 @@
+{
+  "source": "https://10fastfingers.com/typing-test/french",
+  "origin": "https://10fastfingers.com/sounds",
+  "license": "Sons récupérés depuis 10fastfingers.com — usage à vérifier auprès de la source avant distribution.",
+  "format": "MP3 (mono/stéréo, 56–128 kbps)",
+  "description": "Sons de frappe par touche (un MP3 par lettre) + sons de feedback. 10fastfingers les joue via la lib 'use-sound' à volume 0.3.",
+  "juicyness_levels": {
+    "off": "Aucun son",
+    "low": "Sons de frappe par touche uniquement",
+    "mid": "Sons de frappe + feedback : 'correct-alt.mp3' à chaque mot correct (playbackRate qui monte avec le combo, max ~1.6) et 'error.mp3' à chaque erreur"
+  },
+  "keys": {
+    "path": "keys/<touche>.mp3",
+    "available": ["a","b","c","d","e","f","g","h","i","j","k","l","m","n","o","p","q","r","s","t","u","v","w","x","y","z","space","backspace"],
+    "mapping": "Touche en minuscule → fichier. Espace → space.mp3, Backspace → backspace.mp3, toute autre touche → space.mp3 (fallback 'default')"
+  },
+  "feedback": {
+    "correct-alt.mp3": "Joué à chaque mot correct (niveau mid), avec playbackRate croissant selon le combo",
+    "error.mp3": "Joué à chaque mot/erreur (niveau mid)",
+    "correct.mp3": "Variante présente sur le serveur, non utilisée par le code actuel du site"
+  }
+}

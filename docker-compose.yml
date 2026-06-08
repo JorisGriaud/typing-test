@@ -1,6 +1,9 @@
 services:
   api:
+    # `build` + `image` : `docker compose build` construit ET tague l'image
+    # sous ce nom (minuscules obligatoires). `docker compose push` la publie.
     build: ./backend
+    image: lachimeur/fttyping-api:${TAG:-latest}
     environment:
       - DB_PATH=/data/typing.db
       - NODE_ENV=production
@@ -10,6 +13,7 @@ services:
 
   web:
     build: ./frontend
+    image: lachimeur/fttyping-web:${TAG:-latest}
     ports:
       - "8080:80"
     depends_on:

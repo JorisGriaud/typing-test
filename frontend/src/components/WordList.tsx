@@ -40,7 +40,7 @@ export function WordList({ heat, wordClass, wordStyle, showExpected = false, emp
 
   return (
     <div className="relative">
-      <p className="font-mono text-[1.4rem] leading-relaxed">
+      <div className="flex flex-wrap gap-x-2 gap-y-1 font-mono text-[1.4rem] leading-relaxed">
         {heat.map((hw, i) => (
           <span
             key={i}
@@ -49,13 +49,13 @@ export function WordList({ heat, wordClass, wordStyle, showExpected = false, emp
               setHover({ i, left: el.offsetLeft, top: el.offsetTop, w: el.offsetWidth });
             }}
             onMouseLeave={() => setHover(null)}
-            className={`mx-1 cursor-help ${wordClass?.(hw) ?? ''}`}
+            className={`max-w-full cursor-help break-words ${wordClass?.(hw) ?? ''}`}
             style={wordStyle?.(hw)}
           >
             {hw.typed || hw.text}
           </span>
         ))}
-      </p>
+      </div>
 
       {h && hover && (
         <div
